@@ -4,7 +4,7 @@
 
 ---
 
-## 📘 Project Overview
+##  Project Overview
 
 This project presents a 32-bit **GPIO IP Core** designed for integration in SoC environments. It conforms to the **OpenCores GPIO v1.2** specification and supports the **AMBA APB (Advanced Peripheral Bus)** interface.
 
@@ -17,20 +17,20 @@ The core includes:
 
 ---
 
-## 🛠️ Design Features
+##  Design Features
 
-### 🔌 Protocols
+###  Protocols
 - **Bus Interface:** AMBA APB
 - **Interrupts:** Edge-triggered, per-pin configurable
 - **Aux Input:** 32-bit synchronized override input
 
-### 🧩 Submodules
+###  Submodules
 - **APB Slave Interface** – FSM-controlled APB transaction handling
 - **GPIO Register Bank** – Register map with direction, data, and interrupt logic
 - **Auxiliary Input Block** – Synchronizes external async signals
 - **I/O Pad Interface** – Manages tristate bidirectional I/O pads
 
-### 💾 Registers
+###  Registers
 | Address | Name         | Width  | Description                         |
 |---------|--------------|--------|-------------------------------------|
 | 0x00    | RGPIO_IN     | 32-bit | Read-only input pin values          |
@@ -46,30 +46,30 @@ The core includes:
 
 ---
 
-## 🖼️ Block Diagrams
-- ✅ Top Module Diagram
-- ✅ APB Slave Interface
-- ✅ GPIO Register Bank
-- ✅ AUX Input Block
-- ✅ I/O Interface
+##  Block Diagrams
+-  Top Module Diagram
+-  APB Slave Interface
+-  GPIO Register Bank
+-  AUX Input Block
+-  I/O Interface
 
 _All diagrams are inserted in the report before their respective module summaries._
 
 ---
 
-## 📈 ModelSim Simulation Outputs
+##  ModelSim Simulation Outputs
 Waveforms have been captured and added for:
-- ✅ Top Module
-- ✅ APB Interface
-- ✅ Register Bank
-- ✅ AUX Input
-- ✅ I/O Interface
+-  Top Module
+-  APB Interface
+-  Register Bank
+-  AUX Input
+-  I/O Interface
 
 Each waveform illustrates proper signal propagation and expected functional behavior.
 
 ---
 
-## 🔧 Synthesis Summary (Quartus Prime)
+##  Synthesis Summary (Quartus Prime)
 - Target: Intel Cyclone V FPGA
 - Logic Elements: ~280–350
 - Registers: ~130–160
@@ -78,7 +78,7 @@ Each waveform illustrates proper signal propagation and expected functional beha
 
 ---
 
-## ✅ Conclusion
+##  Conclusion
 
 This project successfully implements a modular GPIO IP core that:
 - Integrates smoothly via APB
