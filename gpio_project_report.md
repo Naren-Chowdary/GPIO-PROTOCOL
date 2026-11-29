@@ -4,7 +4,7 @@
 
 ---
 
-## 📘 Project Overview
+##  Project Overview
 
 This project presents a 32-bit **GPIO IP Core** designed for integration in SoC environments. It conforms to the **OpenCores GPIO v1.2** specification and supports the **AMBA APB (Advanced Peripheral Bus)** interface.
 
@@ -19,14 +19,14 @@ The core includes:
 
 ---
 
-## 💠 Design Features
+##  Design Features
 
-### 🔌 Protocols
+###  Protocols
 - **Bus Interface:** AMBA APB
 - **Interrupts:** Edge-triggered, per-pin configurable
 - **Aux Input:** 32-bit synchronized override input
 
-### 🧹 Submodules
+###  Submodules
 
 #### 1. APB Slave Interface
 ![image](https://github.com/user-attachments/assets/5995e74f-81d9-4921-87c3-618477ed3fcd)
@@ -124,7 +124,7 @@ Waveform includes:
 
 ---
 
-## 📀 Register Map
+##  Register Map
 
 | Address | Name         | Width  | Access       | Description                          |
 |---------|--------------|--------|--------------|--------------------------------------|
@@ -141,7 +141,7 @@ Waveform includes:
 
 ---
 
-## 🔊 Interrupt Handling
+## Interrupt Handling
 
 - **RGPIO_INTE:** Enables interrupt per pin
 - **RGPIO_PTRIG:** Selects rising/falling edge
@@ -151,7 +151,7 @@ Waveform includes:
 
 ---
 
-## 💡 Synthesis Summary (Quartus Prime)
+##  Synthesis Summary (Quartus Prime)
 
 | Metric               | Value              |
 |----------------------|--------------------|
@@ -164,7 +164,7 @@ Waveform includes:
 
 ---
 
-## 📅 Conclusion
+##  Conclusion
 
 - Designed a 32-bit GPIO IP Core conforming to OpenCores spec
 - Verified using ModelSim with detailed waveforms
